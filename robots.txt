@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: set the purchased production domain
+Sitemap: https://TODO-set-production-domain.example/sitemap.xml

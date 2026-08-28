@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img">
+  <title>Welcome Home Rent Assistance</title>
+  <desc>Compact favicon of the Welcome Home doorway mark with a small cross.</desc>
+  <rect width="64" height="64" rx="12" fill="#1A2744"/>
+  <path fill="none" stroke="#C4A35A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" d="M14 54V30a18 18 0 0 1 36 0v24"/>
+  <path fill="none" stroke="#F7F2E8" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" d="M24 54V38a8 8 0 0 1 16 0v16"/>
+  <path fill="#C4A35A" d="M30.5 7h3v4.5h4.5v3h-4.5V19h-3v-4.5H26v-3h4.5z"/>
+</svg>

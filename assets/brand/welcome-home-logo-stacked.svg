@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 176" role="img">
+  <title>Welcome Home Rent Assistance</title>
+  <desc>Stacked program identity: doorway mark above the program name. Original artwork, not a partner logo.</desc>
+  <rect x="68" y="4" width="64" height="64" rx="12" fill="#1A2744"/>
+  <path fill="none" stroke="#C4A35A" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" d="M80 56V34a18 18 0 0 1 36 0v22"/>
+  <path fill="none" stroke="#F7F2E8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M90 56V42a8 8 0 0 1 16 0v14"/>
+  <path fill="#C4A35A" d="M97 10h2v4h4v2h-4v4h-2v-4h-4v-2h4z"/>
+  <rect x="92" y="54.5" width="12" height="2.5" rx="1" fill="#6E2C38"/>
+  <text x="100" y="110" text-anchor="middle" fill="#1A2744" font-family="Georgia, 'Iowan Old Style', Palatino, 'Times New Roman', serif" font-size="24" font-weight="700">Welcome Home</text>
+  <text x="100" y="136" text-anchor="middle" fill="#6E2C38" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2.2">RENT ASSISTANCE</text>
+</svg>

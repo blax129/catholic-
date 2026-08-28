@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Welcome Home Rent Assistance">
+  <rect width="48" height="48" rx="8" fill="#1A2744"/>
+  <path fill="none" stroke="#C4A35A" stroke-width="2" d="M10 40 V22 A14 14 0 0 1 38 22 V40"/>
+  <path fill="none" stroke="#F7F2E8" stroke-width="1.75" d="M19 40 V29 A5 5 0 0 1 29 29 V40"/>
+  <path fill="#C4A35A" d="M23 8h2v3h3v2h-3v3h-2v-3h-3v-2h3z"/>
+</svg>

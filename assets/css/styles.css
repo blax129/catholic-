@@ -966,6 +966,66 @@ table.coverage {
   color: var(--color-ivory);
 }
 
+.footer-logos {
+  width: min(100% - 2rem, var(--content));
+  margin: var(--space-6) auto 0;
+  padding: var(--space-5) 0 0;
+  border-top: 1px solid rgba(247, 242, 232, 0.18);
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.footer-logos li {
+  margin: 0;
+}
+
+.footer-logos a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  height: 4.35rem;
+  min-width: 4.35rem;
+  padding: 0.5rem 0.8rem;
+  background: var(--color-white);
+  border-radius: 0.55rem;
+  text-decoration: none;
+  color: var(--color-navy);
+}
+
+.footer-logos a:hover,
+.footer-logos a:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 3px;
+}
+
+.footer-logos__img {
+  display: block;
+  height: 3.2rem;
+  width: auto;
+  max-width: 12rem;
+  object-fit: contain;
+}
+
+.footer-logos__img--ccusa {
+  height: 3.35rem;
+}
+
+.footer-logos__img--ppm {
+  height: 3.35rem;
+  width: 3.35rem;
+  border-radius: 0.55rem;
+}
+
+.footer-logos__img--eho {
+  height: 2.85rem;
+  max-width: 13.5rem;
+}
+
 .footer-nav__title {
   font-size: 0.82rem;
   letter-spacing: 0.1em;
@@ -986,11 +1046,12 @@ table.coverage {
 
 .site-footer__legal {
   width: min(100% - 2rem, var(--content));
-  margin: var(--space-6) auto 0;
-  padding-top: var(--space-4);
-  border-top: 1px solid rgba(247, 242, 232, 0.18);
+  margin: var(--space-4) auto 0;
+  padding-top: 0;
+  border-top: 0;
   font-size: 0.92rem;
   color: #d9d3c6;
+  text-align: center;
 }
 
 .cta-band {
@@ -1110,6 +1171,29 @@ main {
   .steps--preview,
   .site-footer__inner {
     grid-template-columns: 1fr;
+  }
+
+  .footer-logos {
+    gap: 0.6rem;
+  }
+
+  .footer-logos a {
+    height: 3.85rem;
+    min-width: 3.85rem;
+    padding: 0.4rem 0.6rem;
+  }
+
+  .footer-logos__img--ccusa,
+  .footer-logos__img--ppm {
+    height: 2.9rem;
+  }
+
+  .footer-logos__img--ppm {
+    width: 2.9rem;
+  }
+
+  .footer-logos__img--eho {
+    height: 2.45rem;
   }
 
   .hero {

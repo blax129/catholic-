@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 64" role="img">
+  <title>Equal Housing Opportunity</title>
+  <desc>Fair housing identifier: a house in a circle with the words Equal Housing Opportunity. Original artwork for this site, not a partner logo.</desc>
+  <circle cx="32" cy="32" r="20.5" fill="none" stroke="#1a2744" stroke-width="2.1"/>
+  <path fill="#1a2744" d="M32 16.4 17.6 29.4h3.7V47h10.1V36.6h8V47h10.1V29.4h3.7Z"/>
+  <text x="62" y="27" fill="#1a2744" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.14em">EQUAL HOUSING</text>
+  <text x="62" y="48" fill="#1a2744" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.14em">OPPORTUNITY</text>
+</svg>

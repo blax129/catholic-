@@ -64,7 +64,7 @@
   function setSupportEmail() {
     var nodes = document.querySelectorAll(".js-support-email");
     var email = config().supportEmail;
-    var fallback = "placeholder@gmail.com";
+    var fallback = "info@catholiccharitiesusa.org";
 
     for (var i = 0; i < nodes.length; i += 1) {
       var node = nodes[i];
@@ -74,6 +74,29 @@
       link.href = "mailto:" + address;
       link.textContent = address;
       node.appendChild(link);
+    }
+  }
+
+  function setSupportPhone() {
+    var nodes = document.querySelectorAll(".js-support-phone");
+    var phone = config().supportPhone || "703-549-1390";
+    var href = config().supportPhoneHref || "tel:+17035491390";
+    for (var i = 0; i < nodes.length; i += 1) {
+      var node = nodes[i];
+      node.replaceChildren();
+      var link = document.createElement("a");
+      link.href = href;
+      link.textContent = phone;
+      node.appendChild(link);
+    }
+  }
+
+  function initPartnerLogos() {
+    var imgs = document.querySelectorAll(".footer-logos img");
+    for (var i = 0; i < imgs.length; i += 1) {
+      imgs[i].addEventListener("error", function () {
+        this.hidden = true;
+      });
     }
   }
 
@@ -366,11 +389,13 @@
   document.addEventListener("DOMContentLoaded", function () {
     setYear();
     setSupportEmail();
+    setSupportPhone();
     setCurrentNav();
     setStoriesNav();
     initHomeStories();
     initStoriesPage();
     initCalculator();
     initMobileNav();
+    initPartnerLogos();
   });
 })();

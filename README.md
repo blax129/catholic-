@@ -30,21 +30,23 @@ Original Welcome Home identity (not a partner logo):
 
 Do not replace these with Catholic Charities USA or Private Property Management artwork.
 
-## Temporary support email
+## Contact
 
-The public address is currently `placeholder@gmail.com` (`mailto:placeholder@gmail.com`), set in `assets/js/config.js`.
+Public contact details (set in `assets/js/config.js`):
 
-**This mailbox is temporary.** Replace it before public deployment unless the program controls that mailbox. Change `supportEmail` in `assets/js/config.js` and the visible `mailto:` links in the HTML.
+- Telephone: `703-549-1390`
+- Email: `info@catholiccharitiesusa.org`
 
 ## Approved partner logos
 
-Continue using text names and official website links unless authorized files exist in `assets/approved/logos/`.
+The footer shows the authorized Catholic Charities USA mark, the Private Property Management mark, and Equal Housing Opportunity.
 
-If partners supply official logos:
+- `assets/approved/logos/catholic-charities-usa.svg`
+- `assets/approved/logos/catholic-charities-usa.png`
+- `assets/approved/logos/private-property-management.png`
+- `assets/approved/logos/equal-housing-opportunity.svg`
 
-1. Place the files in `assets/approved/logos/` without editing proportions, colors, or required clear space.
-2. Reference those files in the partnership bar or about page.
-3. Do not generate stand-in marks that could be mistaken for official partner logos.
+Replace those files in place if higher-resolution authorized artwork is supplied. Do not redraw or restyle partner logos.
 
 ## Recipient photographs
 
@@ -66,11 +68,13 @@ Until then, Stories stays out of the navigation and the homepage omits that sect
 
 `netlify.toml` publishes the site root and provides a custom 404 page.
 
+New public Free-plan sites may show a floating **Powered by Netlify** badge. That badge is injected by Netlify, not by this repo. Turn it off in the Netlify UI: **Project configuration → General → Powered by Netlify badge**. The change applies on the next page load; no redeploy is required.
+
 ## Editable content
 
 | What | Where |
 | --- | --- |
-| Support email, production flag, canonical origin | `assets/js/config.js` |
+| Support email, phone, production flag, canonical origin | `assets/js/config.js` |
 | Recipient records | `data/recipients.js` |
 | Page copy | the `.html` files in this folder |
 | Visual design | `assets/css/styles.css` |
@@ -82,11 +86,10 @@ Until then, Stories stays out of the navigation and the homepage omits that sect
 Do not treat the site as public-ready until all of the following are done:
 
 1. Insert the exact authorized Catholic Charities legal entity.
-2. Supply approved partner logos into `assets/approved/logos/` if partners require them on this site.
+2. Replace partner logo files in `assets/approved/logos/` if higher-resolution authorized artwork is supplied.
 3. Supply and verify real recipient photos, copy, and consents, or keep stories hidden.
-4. Replace `placeholder@gmail.com` unless the program controls that mailbox.
-5. Set the purchased production domain and canonical URLs.
-6. Obtain final partner approval of all public copy.
+4. Set the purchased production domain and canonical URLs.
+5. Obtain final partner approval of all public copy.
 
 ## What this release does not include
 

@@ -12,12 +12,13 @@ Put authorized logo files in:
 
 Do not download or recreate partner logos. Do not use files from either organization's website unless they were supplied here with authorization.
 
-Suggested filenames (replace after files arrive):
+Suggested filenames:
 
 - `assets/approved/logos/catholic-charities-usa.svg`
-- `assets/approved/logos/private-property-management.svg`
+- `assets/approved/logos/private-property-management.png`
+- `assets/approved/logos/equal-housing-opportunity.svg`
 
-Until those files exist, the site uses text names and official website links for both partners, plus the original Welcome Home program identity in `assets/brand/`. Do not create stand-in partner logos.
+Replace files in place if higher-resolution authorized artwork is supplied. Do not redraw or restyle partner logos.
 
 ## Recipient photographs
 
